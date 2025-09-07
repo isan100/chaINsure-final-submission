@@ -2,17 +2,17 @@
 
 [[package]]
 name = "algokit-utils"
-version = "3.0.0"
+version = "4.2.0"
 description = "Utilities for Algorand development for use by AlgoKit"
 optional = false
 python-versions = "<4.0,>=3.10"
 groups = ["main"]
 files = [
-    {file = "algokit_utils-3.0.0-py3-none-any.whl", hash = "sha256:f044a433ff9e102c92ddfb762e40996bbd14aa1634f269ae99b23575dba8bf16"},
+    {file = "algokit_utils-4.2.0-py3-none-any.whl", hash = "sha256:e6adb1779971c5748c5f518b9864e4ca20d80e411c393616ea986bc097df4647"},
 ]
 
 [package.dependencies]
-httpx = ">=0.23.1,<0.24.0"
+httpx = ">=0.23.1,<=0.28.1"
 py-algorand-sdk = ">=2.4.0,<3.0.0"
 typing-extensions = ">=4.6.0"
 
@@ -873,4 +873,4 @@ test = ["covdefaults (>=2.3)", "coverage (>=7.2.7)", "coverage-enable-subprocess
 [metadata]
 lock-version = "2.1"
 python-versions = "^3.12"
-content-hash = "0ae798dcc9e026609852316f56702c9a8f9f2ad40d8a02a39e32ee60fb37e621"
+content-hash = "7a1898fd6955abcecb73caebd7c15497381359e251eec5f373cb6476ff0a7531"
